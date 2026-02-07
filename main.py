@@ -153,7 +153,7 @@ while True:
                 print("圖片發送失敗，保留截圖檔案")
         else:
             print(f"{now_time()}: 沒有變更")
-            
+            '''
             screenshot.screenshot()
             send_message()
             if send_image():
@@ -163,7 +163,7 @@ while True:
                     print("截圖已刪除")
             else:
                 print("圖片發送失敗，保留截圖檔案")
-            
+            '''
         previous_hash = current_hash
         time.sleep(check_interval)
 
